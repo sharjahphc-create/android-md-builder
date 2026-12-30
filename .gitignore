@@ -1,0 +1,8 @@
+node_modules/
+web/dist/
+plugin/build/
+plugin/.gradle/
+plugin/src/main/resources/web/
+.idea/
+*.iml
+.DS_Store

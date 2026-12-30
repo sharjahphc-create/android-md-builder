@@ -1,0 +1,17 @@
+<idea-plugin>
+    <id>com.elisha.android-md-builder</id>
+    <name>Android MD Builder</name>
+    <vendor>Elisha</vendor>
+    <description>
+        Client-side Android project documentation builder for developers and AI coding agents.
+    </description>
+
+    <depends>com.intellij.modules.platform</depends>
+    <depends>com.intellij.modules.jcef</depends>
+
+    <extensions defaultExtensionNs="com.intellij">
+        <toolWindow id="Android MD Builder"
+                    anchor="right"
+                    factoryClass="com.elisha.mdbuilder.MdBuilderToolWindowFactory"/>
+    </extensions>
+</idea-plugin>
