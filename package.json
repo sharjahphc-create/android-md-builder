@@ -1,0 +1,15 @@
+{
+  "name": "android-md-builder",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "workspaces": [
+    "web"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace=android-md-builder-web",
+    "build": "npm run build --workspace=android-md-builder-web",
+    "lint": "npm run lint --workspace=android-md-builder-web",
+    "preview": "npm run preview --workspace=android-md-builder-web"
+  }
+}

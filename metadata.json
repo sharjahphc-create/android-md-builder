@@ -1,0 +1,5 @@
+{
+  "name": "Android MD Builder",
+  "description": "Generate consistent Android project documentation and AI coding-agent rules.",
+  "requestFramePermissions": []
+}
